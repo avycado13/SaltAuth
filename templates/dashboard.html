@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 20px;
+      background-color: #f9f3ec;
+      color: #2d3436;
+      text-align: center;
+    }
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 30px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    h1 {
+      color: #0984e3;
+    }
+    .logout {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background-color: #e74c3c;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    .logout:hover {
+      background-color: #c0392b;
+    }
+    .security-note {
+      margin-top: 30px;
+      font-size: 14px;
+      color: #7f8c8d;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Welcome, {{ username }}!</h1>
+    <p>You have successfully authenticated using conversational verification.</p>
+    <p>Your session is secured with military-grade cryptography and amphibian vowels.</p>
+    
+    <form action="/logout" method="post">
+      <button type="submit" class="logout">Logout</button>
+    </form>
+    
+    <div class="security-note">
+      🔐 This session will expire when the moon phase changes or when Snorlax digests your password.
+    </div>
+  </div>
+</body>
+</html>

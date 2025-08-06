@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>SALT AUTH — Military-Grade Cryptography & Culinary Consultation</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 20px;
+      background-color: #f9f3ec;
+      color: #2d3436;
+    }
+
+    form {
+      border: 2px dashed #0984e3;
+      padding: 20px;
+      margin-bottom: 40px;
+      background: #ffffff;
+      border-radius: 10px;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+    }
+
+    input, select, button {
+      margin-top: 5px;
+      margin-bottom: 15px;
+      padding: 6px;
+      font-size: 14px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .ritual-answer {
+      display: none;
+      margin-top: -10px;
+      margin-bottom: 15px;
+    }
+
+    #frog-hint {
+      position: absolute;
+      bottom: 10px;
+      right: 20px;
+      font-size: 24px;
+      cursor: help;
+    }
+
+    #frog-hint:hover::after {
+      content: "Today’s special: replace your vowels with amphibians.";
+      position: absolute;
+      bottom: 120%;
+      right: 0;
+      background-color: #222;
+      color: #fff;
+      padding: 6px 10px;
+      border-radius: 4px;
+      white-space: nowrap;
+      font-size: 12px;
+      opacity: 0.95;
+      z-index: 999;
+    }
+  </style>
+</head>
+<body>
+
+  <form action="/register" method="post">
+    <h1>Register</h1>
+
+    <label for="username">Username:</label>
+    <input type="text" id="username" name="username" required>
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" required>
+
+    <p id="riddle">{{ riddle }}</p>
+
+    <label for="riddle_answer">Riddle Answer:</label>
+    <input type="text" id="riddle_answer" name="riddle_answer" required>
+
+    <label for="filling">Preferred Sandwich Filling</label>
+    <select id="filling" name="filling">
+      <option value="ham">Mayo (Encrypted)</option>
+      <option value="turkey">Ham (Hashed)</option>
+      <option value="veggie">Moon Cheese (Phased)</option>
+      <option value="tuna">Pikachu (Detective)</option>
+      <option value="egg">Legal Reasons (Redacted)</option>
+      <option value="cheese">Gibbous Tuna (see below…)</option>
+    </select>
+
+    <label for="object_description">
+      “Before proceeding, spin around exactly 4.5 times, whisper the name of your favorite condiment to the nearest electrical outlet, then select the third object you see when you open your freezer. Type a 6-word sentence about it.”
+    </label>
+    <input type="text" id="object_description" name="object_description" placeholder="..." required>
+
+    <label for="shoe_size">Shoe Size:</label>
+    <input type="number" id="shoe_size" name="shoe_size" placeholder="8" required>
+
+
+
+    <button type="submit">Register</button>
+    <div id="frog-hint">🐸</div>
+  </form>
+
+  <div style="
+    margin-top: 40px;
+    padding: 12px;
+    background-color: #ffeaa7;
+    font-family: monospace;
+    border-top: 2px dashed #d35400;
+    color: #2d3436;
+  ">
+    🔐 <strong>Security Tip of the Day:</strong><br>
+    “Never share your password, unless it’s been blessed by the moon and partially digested by Snorlax.”
+  </div>
+
+  <footer style="margin-top: 60px; font-size: 14px; color: #636e72;">
+    <p>© 2025 SaltAuth. All rights reserved.</p>
+  </footer>
+</body>
+</html>
